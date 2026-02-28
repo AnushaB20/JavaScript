@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Return keyword</title>
+</head>
+<body>
+   <h1>Return keyword</h1>
+   
+   
+   <script>
+
+    //1
+     function demo(a,b){
+        return a+b;
+     }
+     let t=demo(2,2);
+     console.log(t);
+
+    //2
+    function demo2(){
+        return"hello";
+    }
+    let t1=demo2()
+    console.log(t1.concat(" bye bye"));
+
+    //explicit return
+    //1
+    function demo3(){
+        return "hello";
+     }
+     let t2=demo3();
+     console.log(t2);
+     //2
+     let x=()=>{
+        return"Bengalore";
+     }
+     let x1=x()
+     console.log(x1);
+
+     //implicit return
+     let add=(a,b)=>a+b;
+     let add1=add(5,5);
+     console.log(add1);
+
+
+   </script>
+</body>
+</html>
